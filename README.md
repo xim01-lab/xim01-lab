@@ -1,77 +1,101 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=180&section=header&text=Ahmad%20Sulistiyo&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=AI%20Video%20Tools%20Builder%20%E2%80%A2%20Informatics%20Engineering%20Student&descAlignY=54&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050a14,50:0e7490,100:22d3ee&text=Ahmad%20Sulistiyo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Video%20Tools%20Builder%20%E2%80%A2%20Informatics%20Engineering%20Student&descAlignY=58&descSize=17&animation=twinkling)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2C9FDB&center=true&vCenter=true&width=600&lines=AI+Video+Tools+Builder;Caption+%26+Clip+Automation+for+Creators;TypeScript+%E2%80%A2+Python+%E2%80%A2+Whisper+%E2%80%A2+LLM;Always+learning%2C+building%2C+shipping)
+![typing](https://readme-typing-svg.demolab.com?font=Consolas&size=21&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+Caption+Studio+%E2%80%94+AI+captions+%26+clips;Turning+long+videos+into+viral+shorts;Fullstack+foundation+from+CodePolitan;Open+to+freelance+%26+remote+work)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-sulistiyo-1b6702452)
-![Profile Views](https://komarev.com/ghpvc/?username=xim01-lab&label=Profile%20Views&color=2C5364&style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad_Sulistiyo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-sulistiyo-1b6702452)
+![Profile Views](https://komarev.com/ghpvc/?username=xim01-lab&label=Profile%20Views&color=0e7490&style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open_to-Freelance_%26_Remote-22d3ee?style=for-the-badge)
 
-## :technologist: About Me
+![dashboard](https://samdev-pulse.vercel.app/api/profile?username=xim01-lab&theme=midnightneon&align=center)
 
-```ts
+## :zap: About Me
+
+Informatics Engineering student from **Kota Pekalongan, Indonesia**, building **AI video tools for creators**. My main project, **Caption Studio**, turns long podcasts and lectures into captioned short clips automatically — transcription, virality scoring, face tracking, and animated captions, all on-device.
+
+I studied fullstack web development at **CodePolitan** (Lifetime program) and keep building in public: shipping real tools, learning Flutter and AI application engineering, and preparing for freelance and remote work.
+
+```typescript
 const ahmad = {
-name: "Ahmad Sulistiyo",
-role: "AI Video Tools Builder",
-study: "Informatics Engineering, Indonesia",
-base: "Pekalongan, Central Java",
-focus: "Caption & clip automation for creators and podcasters",
-currentlyLearning: ["JavaScript", "Node.js", "Flutter", "AI Engineering", "English (toward B2)"],
-goal: "Build tools that save creators hours every week.",
+  role: "AI Video Tools Builder",
+  focus: ["Captions", "Short clips", "Creator automation"],
+  building: "Caption Studio",
+  learning: ["Flutter", "AI application engineering", "English to B2"],
+  openTo: ["Freelance projects", "Remote roles", "Collaboration"],
 };
 ```
 
-## :hammer_and_wrench: Tech Stack
+## :brain: Neural Skill Map
 
-![Working stack](https://skillicons.dev/icons?i=ts,py,html,css,tailwind,git,github,vscode&theme=dark)
+![neural skill map](./neural-map.svg)
 
-**Foundation (CodePolitan):** HTML, CSS, responsive web design, Git, and programming fundamentals. I hold a CodePolitan Fullstack Web Development lifetime package and am working through the roadmap with hands-on practice.
+## :hammer_and_wrench: Skills — Studied at CodePolitan, Applied in Projects
 
-**Currently learning:**
+### Languages & Fundamentals
+![languages](https://skillicons.dev/icons?i=html,css,js,ts,php,py&theme=dark)
 
-![Currently learning](https://skillicons.dev/icons?i=js,nodejs,flutter,dart&theme=dark)
+HTML, CSS, JavaScript, TypeScript, PHP, and Python — the foundation of everything I build, from responsive pages to the TypeScript + Python core of Caption Studio.
+
+### Frontend Development
+![frontend](https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap&theme=dark)
+
+React, Vue, Next.js, Tailwind CSS, and Bootstrap. I build interfaces with Blade + Tailwind in team projects and canvas-based editors in Caption Studio.
+
+### Backend & APIs
+![backend](https://skillicons.dev/icons?i=laravel,nodejs,express&theme=dark)
+
+Laravel, CodeIgniter, Node.js, Express, and REST API design — routing, authentication, and data flow for web applications.
+
+### Databases
+![databases](https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark)
+
+MySQL for relational data, MongoDB for documents, and Firebase for realtime features and auth.
+
+### Deployment & Tools
+![deployment](https://skillicons.dev/icons?i=git,github,docker,vercel,vscode&theme=dark)
+
+Git and GitHub for version control, Docker for containers, VPS and cPanel for hosting, Vercel for frontend deployment.
+
+### AI & Media Engineering
+![ai](https://skillicons.dev/icons?i=ts,py,ffmpeg&theme=dark)
+
+Whisper speech-to-text, LLM APIs for clip scoring and titles, FFmpeg pipelines for rendering, and canvas caption engines that match export pixel-for-pixel.
 
 ## :rocket: Featured Projects
 
-### :clapper: Caption Studio  AI caption & clip tool (solo product)
+### Caption Studio — AI Captions & Magic Clips
+Turns a long video into ready-to-post shorts: upload or paste a YouTube link, get AI-picked clips with animated captions.
 
-A local-first AI captioning and clipping tool: no uploads, no per-minute fees, bring your own API keys. It turns long podcasts and lectures into ready-to-post 9:16 clips with animated captions.
+- **21 caption styles** matched 1:1 against a leading commercial tool, identical in preview and exported MP4
+- Benchmark: **48-minute podcast → 6 clips in ~150 seconds**, 94% caption accuracy
+- Magic Clips with virality scoring, face tracking, exports from **360p to 4K**
+- 148+ automated tests; runs fully on-device with bring-your-own API keys
 
-:white_check_mark: 21 animated caption styles replicated 1:1 from leading paid tools, verified frame-by-frame in the exported MP4<br>
-:white_check_mark: A 48-minute Indonesian podcast became 6 ready-to-post clips in about 150 seconds<br>
-:white_check_mark: 148+ automated tests, including pixel-level caption verification<br>
-:white_check_mark: Magic Clips with virality scoring, face tracking, and exports from 360p to 4K
+![Caption Studio stack](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+### Naka Home Dekor — Team Project, Frontend Contributor
+Home-decor business website built with my teammate. I contributed the **landing page and service module UI** (Blade + Tailwind CSS); my teammate handles backend and admin.
 
-### :house: [Naka Home Dekor](https://github.com/fithnanriatan/naka-home-dekor)  team project, frontend contributor
+[View repository](https://github.com/fithnanriatan/naka-home-dekor)
 
-A home-decor business website built with Laravel. My contribution is on the frontend side: the landing page and service module interface, working in Blade templates with Tailwind CSS alongside my teammate who handles the backend and admin.
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## :world_map: Skill Roadmap
 
-## :seedling: Currently Learning
+![skill roadmap](./roadmap.svg)
 
-| Area | Topics |
-| --- | --- |
-| :movie_camera: AI Video Tools | Whisper pipelines, LLM integration, agent workflows |
-| :art: Frontend | JavaScript & TypeScript in depth, responsive UI |
-| :gear: Backend | Node.js, Express, REST API, Docker |
-| :iphone: Mobile | Dart & Flutter |
-| :speech_balloon: English | From A2 toward B2, for client communication |
+## :snake: Contribution Snake
 
-## :chart_with_upwards_trend: GitHub Stats
+![snake](https://raw.githubusercontent.com/xim01-lab/xim01-lab/output/github-snake-dark.svg)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=xim01-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=2C9FDB&fire=2C9FDB&currStreakLabel=2C9FDB)
+## :briefcase: What I Can Do for You
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=xim01-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2C9FDB&icon_color=2C9FDB)
+- **Caption & clip automation** for podcasts, lectures, and creator content
+- **Frontend pages** with Tailwind CSS — landing pages and service modules
+- **AI tooling prototypes** — transcription, summarization, and content pipelines
 
-## :handshake: What I Can Do for You
+## :handshake: Connect
 
-Caption and clip production for podcast and creator channels; custom AI video tools and caption engines; frontend pages for business websites; content workflow automation with AI agents.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-sulistiyo-1b6702452)
+[![GitHub](https://img.shields.io/badge/GitHub-xim01--lab-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xim01-lab)
 
-## :mailbox: Connect
-
-LinkedIn: https://www.linkedin.com/in/ahmad-sulistiyo-1b6702452
-
-*Always learning, building, and shipping. :rocket:*
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer&animation=twinkling)
+![footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22d3ee,50:0e7490,100:050a14&section=footer&animation=twinkling)
