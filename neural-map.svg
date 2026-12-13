@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
 <style>
 text{font-family:'Segoe UI',Consolas,monospace}
 .branch{font-size:15px;font-weight:700;letter-spacing:2px}
-.leaf{font-size:12.5px;fill:#cbd5e1}
+.leaf{font-size:13px;fill:#cbd5e1}
 .center1{font-size:21px;font-weight:800;fill:#ffffff;letter-spacing:3px}
 .center2{font-size:11px;fill:#7dd3fc;letter-spacing:3px}
-.title{font-size:13px;fill:#64748b;letter-spacing:4px}
 .link{stroke-width:1.6;fill:none;stroke-dasharray:5 7;animation:flow 1.6s linear infinite;opacity:.75}
 .leaflink{stroke:#334155;stroke-width:1;fill:none;opacity:.8}
 .pulse{animation:pulse 2.6s ease-in-out infinite}
 @keyframes flow{to{stroke-dashoffset:-24}}
 @keyframes pulse{0%,100%{opacity:.25}50%{opacity:.85}}
 </style>
-<rect width="960" height="560" rx="18" fill="#050a14"/>
+<rect width="960" height="600" rx="18" fill="#050a14"/>
 <circle cx="40" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="40" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="40" cy="120" r="1.3" fill="#1e293b"/>
@@ -26,6 +25,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="40" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="40" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="40" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="40" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="80" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="80" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="80" cy="120" r="1.3" fill="#1e293b"/>
@@ -39,6 +39,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="80" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="80" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="80" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="80" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="120" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="120" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="120" cy="120" r="1.3" fill="#1e293b"/>
@@ -52,6 +53,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="120" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="120" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="120" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="120" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="160" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="160" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="160" cy="120" r="1.3" fill="#1e293b"/>
@@ -65,6 +67,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="160" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="160" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="160" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="160" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="200" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="200" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="200" cy="120" r="1.3" fill="#1e293b"/>
@@ -78,6 +81,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="200" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="200" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="200" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="200" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="240" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="240" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="240" cy="120" r="1.3" fill="#1e293b"/>
@@ -91,6 +95,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="240" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="240" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="240" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="240" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="280" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="280" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="280" cy="120" r="1.3" fill="#1e293b"/>
@@ -104,6 +109,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="280" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="280" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="280" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="280" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="320" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="320" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="320" cy="120" r="1.3" fill="#1e293b"/>
@@ -117,6 +123,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="320" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="320" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="320" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="320" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="360" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="360" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="360" cy="120" r="1.3" fill="#1e293b"/>
@@ -130,6 +137,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="360" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="360" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="360" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="360" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="400" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="400" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="400" cy="120" r="1.3" fill="#1e293b"/>
@@ -143,6 +151,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="400" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="400" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="400" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="400" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="440" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="440" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="440" cy="120" r="1.3" fill="#1e293b"/>
@@ -156,6 +165,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="440" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="440" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="440" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="440" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="480" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="480" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="480" cy="120" r="1.3" fill="#1e293b"/>
@@ -169,6 +179,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="480" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="480" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="480" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="480" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="520" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="520" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="520" cy="120" r="1.3" fill="#1e293b"/>
@@ -182,6 +193,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="520" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="520" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="520" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="520" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="560" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="560" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="560" cy="120" r="1.3" fill="#1e293b"/>
@@ -195,6 +207,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="560" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="560" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="560" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="560" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="600" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="600" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="600" cy="120" r="1.3" fill="#1e293b"/>
@@ -208,6 +221,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="600" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="600" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="600" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="600" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="640" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="640" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="640" cy="120" r="1.3" fill="#1e293b"/>
@@ -221,6 +235,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="640" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="640" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="640" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="640" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="680" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="680" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="680" cy="120" r="1.3" fill="#1e293b"/>
@@ -234,6 +249,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="680" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="680" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="680" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="680" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="720" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="720" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="720" cy="120" r="1.3" fill="#1e293b"/>
@@ -247,6 +263,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="720" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="720" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="720" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="720" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="760" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="760" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="760" cy="120" r="1.3" fill="#1e293b"/>
@@ -260,6 +277,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="760" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="760" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="760" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="760" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="800" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="800" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="800" cy="120" r="1.3" fill="#1e293b"/>
@@ -273,6 +291,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="800" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="800" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="800" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="800" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="840" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="840" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="840" cy="120" r="1.3" fill="#1e293b"/>
@@ -286,6 +305,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="840" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="840" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="840" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="840" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="880" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="880" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="880" cy="120" r="1.3" fill="#1e293b"/>
@@ -299,6 +319,7 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="880" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="880" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="880" cy="520" r="1.3" fill="#1e293b"/>
+<circle cx="880" cy="560" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="40" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="80" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="120" r="1.3" fill="#1e293b"/>
@@ -312,126 +333,126 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="920" cy="440" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="480" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="520" r="1.3" fill="#1e293b"/>
-<text x="480" y="38" text-anchor="middle" class="title">NEURAL SKILL MAP</text>
-<path class="link" stroke="#22d3ee" d="M480,280 Q480.0,163.5 480,95"/>
-<line class="leaflink" x1="480" y1="95" x2="414" y2="56"/>
-<circle cx="414" cy="56" r="3.2" fill="#22d3ee"/>
-<text x="414" y="47" text-anchor="middle" class="leaf">HTML</text>
-<line class="leaflink" x1="480" y1="95" x2="439" y2="56"/>
-<circle cx="439" cy="56" r="3.2" fill="#22d3ee"/>
-<text x="439" y="47" text-anchor="middle" class="leaf">CSS</text>
-<line class="leaflink" x1="480" y1="95" x2="466" y2="56"/>
-<circle cx="466" cy="56" r="3.2" fill="#22d3ee"/>
-<text x="466" y="47" text-anchor="middle" class="leaf">JavaScript</text>
-<line class="leaflink" x1="480" y1="95" x2="494" y2="56"/>
-<circle cx="494" cy="56" r="3.2" fill="#22d3ee"/>
-<text x="494" y="47" text-anchor="middle" class="leaf">TypeScript</text>
-<line class="leaflink" x1="480" y1="95" x2="521" y2="56"/>
-<circle cx="521" cy="56" r="3.2" fill="#22d3ee"/>
-<text x="521" y="47" text-anchor="middle" class="leaf">PHP</text>
-<line class="leaflink" x1="480" y1="95" x2="546" y2="56"/>
-<circle cx="546" cy="56" r="3.2" fill="#22d3ee"/>
-<text x="546" y="47" text-anchor="middle" class="leaf">Python</text>
-<circle class="pulse" cx="480" cy="95" r="26" fill="#22d3ee" opacity=".25"/>
-<circle cx="480" cy="95" r="13" fill="#0b1220" stroke="#22d3ee" stroke-width="2.4"/>
-<circle cx="480" cy="95" r="4.5" fill="#22d3ee"/>
-<text x="480" y="61" text-anchor="middle" class="branch" fill="#22d3ee">LANGUAGES</text>
-<path class="link" stroke="#a78bfa" d="M480,280 Q609.9038105676658,209.75 740,188"/>
-<line class="leaflink" x1="740" y1="188" x2="792" y2="121"/>
-<circle cx="792" cy="121" r="3.2" fill="#a78bfa"/>
-<text x="792" y="112" text-anchor="middle" class="leaf">React</text>
-<line class="leaflink" x1="740" y1="188" x2="820" y2="133"/>
-<circle cx="820" cy="133" r="3.2" fill="#a78bfa"/>
-<text x="820" y="124" text-anchor="middle" class="leaf">Vue</text>
-<line class="leaflink" x1="740" y1="188" x2="842" y2="150"/>
-<circle cx="842" cy="150" r="3.2" fill="#a78bfa"/>
-<text x="842" y="142" text-anchor="middle" class="leaf">Next.js</text>
-<line class="leaflink" x1="740" y1="188" x2="855" y2="171"/>
-<circle cx="855" cy="171" r="3.2" fill="#a78bfa"/>
-<text x="855" y="162" text-anchor="middle" class="leaf">Tailwind</text>
-<line class="leaflink" x1="740" y1="188" x2="858" y2="193"/>
-<circle cx="858" cy="193" r="3.2" fill="#a78bfa"/>
-<text x="858" y="184" text-anchor="middle" class="leaf">Bootstrap</text>
-<circle class="pulse" cx="740" cy="188" r="26" fill="#a78bfa" opacity=".25"/>
-<circle cx="740" cy="188" r="13" fill="#0b1220" stroke="#a78bfa" stroke-width="2.4"/>
-<circle cx="740" cy="188" r="4.5" fill="#a78bfa"/>
-<text x="740" y="154" text-anchor="middle" class="branch" fill="#a78bfa">FRONTEND</text>
-<path class="link" stroke="#34d399" d="M480,280 Q609.9038105676658,302.25 740,372"/>
-<line class="leaflink" x1="740" y1="372" x2="858" y2="367"/>
-<circle cx="858" cy="367" r="3.2" fill="#34d399"/>
-<text x="858" y="358" text-anchor="middle" class="leaf">Laravel</text>
-<line class="leaflink" x1="740" y1="372" x2="855" y2="389"/>
-<circle cx="855" cy="389" r="3.2" fill="#34d399"/>
-<text x="855" y="380" text-anchor="middle" class="leaf">CodeIgniter</text>
-<line class="leaflink" x1="740" y1="372" x2="842" y2="410"/>
-<circle cx="842" cy="410" r="3.2" fill="#34d399"/>
-<text x="842" y="400" text-anchor="middle" class="leaf">Node.js</text>
-<line class="leaflink" x1="740" y1="372" x2="820" y2="427"/>
-<circle cx="820" cy="427" r="3.2" fill="#34d399"/>
-<text x="820" y="418" text-anchor="middle" class="leaf">Express</text>
-<line class="leaflink" x1="740" y1="372" x2="792" y2="439"/>
-<circle cx="792" cy="439" r="3.2" fill="#34d399"/>
-<text x="792" y="430" text-anchor="middle" class="leaf">REST API</text>
-<circle class="pulse" cx="740" cy="372" r="26" fill="#34d399" opacity=".25"/>
-<circle cx="740" cy="372" r="13" fill="#0b1220" stroke="#34d399" stroke-width="2.4"/>
-<circle cx="740" cy="372" r="4.5" fill="#34d399"/>
-<text x="740" y="418" text-anchor="middle" class="branch" fill="#34d399">BACKEND</text>
-<path class="link" stroke="#fbbf24" d="M480,280 Q480.0,348.5 480,465"/>
-<line class="leaflink" x1="480" y1="465" x2="546" y2="526"/>
-<circle cx="546" cy="526" r="3.2" fill="#fbbf24"/>
-<text x="546" y="517" text-anchor="middle" class="leaf">MySQL</text>
-<line class="leaflink" x1="480" y1="465" x2="480" y2="536"/>
-<circle cx="480" cy="536" r="3.2" fill="#fbbf24"/>
-<text x="480" y="527" text-anchor="middle" class="leaf">MongoDB</text>
-<line class="leaflink" x1="480" y1="465" x2="414" y2="526"/>
-<circle cx="414" cy="526" r="3.2" fill="#fbbf24"/>
-<text x="414" y="517" text-anchor="middle" class="leaf">Firebase</text>
-<circle class="pulse" cx="480" cy="465" r="26" fill="#fbbf24" opacity=".25"/>
-<circle cx="480" cy="465" r="13" fill="#0b1220" stroke="#fbbf24" stroke-width="2.4"/>
-<circle cx="480" cy="465" r="4.5" fill="#fbbf24"/>
-<text x="480" y="511" text-anchor="middle" class="branch" fill="#fbbf24">DATABASE</text>
-<path class="link" stroke="#f472b6" d="M480,280 Q350.0961894323342,302.25 220,372"/>
-<line class="leaflink" x1="220" y1="372" x2="168" y2="439"/>
-<circle cx="168" cy="439" r="3.2" fill="#f472b6"/>
-<text x="168" y="430" text-anchor="middle" class="leaf">Git</text>
-<line class="leaflink" x1="220" y1="372" x2="140" y2="427"/>
-<circle cx="140" cy="427" r="3.2" fill="#f472b6"/>
-<text x="140" y="418" text-anchor="middle" class="leaf">Docker</text>
-<line class="leaflink" x1="220" y1="372" x2="118" y2="410"/>
-<circle cx="118" cy="410" r="3.2" fill="#f472b6"/>
-<text x="118" y="400" text-anchor="middle" class="leaf">VPS</text>
-<line class="leaflink" x1="220" y1="372" x2="105" y2="389"/>
-<circle cx="105" cy="389" r="3.2" fill="#f472b6"/>
-<text x="105" y="380" text-anchor="middle" class="leaf">cPanel</text>
-<line class="leaflink" x1="220" y1="372" x2="102" y2="367"/>
-<circle cx="102" cy="367" r="3.2" fill="#f472b6"/>
-<text x="102" y="358" text-anchor="middle" class="leaf">Vercel</text>
-<circle class="pulse" cx="220" cy="372" r="26" fill="#f472b6" opacity=".25"/>
-<circle cx="220" cy="372" r="13" fill="#0b1220" stroke="#f472b6" stroke-width="2.4"/>
-<circle cx="220" cy="372" r="4.5" fill="#f472b6"/>
-<text x="220" y="418" text-anchor="middle" class="branch" fill="#f472b6">DEPLOYMENT</text>
-<path class="link" stroke="#60a5fa" d="M480,280 Q350.0961894323342,209.75 220,188"/>
-<line class="leaflink" x1="220" y1="188" x2="102" y2="193"/>
-<circle cx="102" cy="193" r="3.2" fill="#60a5fa"/>
-<text x="102" y="184" text-anchor="middle" class="leaf">Whisper</text>
-<line class="leaflink" x1="220" y1="188" x2="105" y2="171"/>
-<circle cx="105" cy="171" r="3.2" fill="#60a5fa"/>
-<text x="105" y="162" text-anchor="middle" class="leaf">LLM APIs</text>
-<line class="leaflink" x1="220" y1="188" x2="118" y2="150"/>
-<circle cx="118" cy="150" r="3.2" fill="#60a5fa"/>
-<text x="118" y="142" text-anchor="middle" class="leaf">FFmpeg</text>
-<line class="leaflink" x1="220" y1="188" x2="140" y2="133"/>
-<circle cx="140" cy="133" r="3.2" fill="#60a5fa"/>
-<text x="140" y="124" text-anchor="middle" class="leaf">Canvas</text>
-<line class="leaflink" x1="220" y1="188" x2="168" y2="121"/>
-<circle cx="168" cy="121" r="3.2" fill="#60a5fa"/>
-<text x="168" y="112" text-anchor="middle" class="leaf">Agents</text>
-<circle class="pulse" cx="220" cy="188" r="26" fill="#60a5fa" opacity=".25"/>
-<circle cx="220" cy="188" r="13" fill="#0b1220" stroke="#60a5fa" stroke-width="2.4"/>
-<circle cx="220" cy="188" r="4.5" fill="#60a5fa"/>
-<text x="220" y="154" text-anchor="middle" class="branch" fill="#60a5fa">AI &amp; MEDIA</text>
-<circle class="pulse" cx="480" cy="280" r="72" fill="#0ea5e9" opacity=".22"/>
-<circle cx="480" cy="280" r="56" fill="#0b1220" stroke="#22d3ee" stroke-width="2.6"/>
-<text x="480" y="276" text-anchor="middle" class="center1">AHMAD</text>
-<text x="480" y="298" text-anchor="middle" class="center2">AI VIDEO TOOLS</text>
+<circle cx="920" cy="560" r="1.3" fill="#1e293b"/>
+<path class="link" stroke="#22d3ee" d="M480,300 Q480.0,178.5 480,105"/>
+<line class="leaflink" x1="480" y1="105" x2="385" y2="44"/>
+<circle cx="385" cy="44" r="3.2" fill="#22d3ee"/>
+<text x="376" y="48" text-anchor="end" class="leaf">HTML</text>
+<line class="leaflink" x1="480" y1="105" x2="419" y2="34"/>
+<circle cx="419" cy="34" r="3.2" fill="#22d3ee"/>
+<text x="410" y="38" text-anchor="end" class="leaf">CSS</text>
+<line class="leaflink" x1="480" y1="105" x2="459" y2="34"/>
+<circle cx="459" cy="34" r="3.2" fill="#22d3ee"/>
+<text x="459" y="24" text-anchor="middle" class="leaf">JavaScript</text>
+<line class="leaflink" x1="480" y1="105" x2="501" y2="34"/>
+<circle cx="501" cy="34" r="3.2" fill="#22d3ee"/>
+<text x="501" y="24" text-anchor="middle" class="leaf">TypeScript</text>
+<line class="leaflink" x1="480" y1="105" x2="541" y2="34"/>
+<circle cx="541" cy="34" r="3.2" fill="#22d3ee"/>
+<text x="550" y="38" text-anchor="start" class="leaf">PHP</text>
+<line class="leaflink" x1="480" y1="105" x2="575" y2="44"/>
+<circle cx="575" cy="44" r="3.2" fill="#22d3ee"/>
+<text x="584" y="48" text-anchor="start" class="leaf">Python</text>
+<circle class="pulse" cx="480" cy="105" r="26" fill="#22d3ee" opacity=".25"/>
+<circle cx="480" cy="105" r="13" fill="#0b1220" stroke="#22d3ee" stroke-width="2.4"/>
+<circle cx="480" cy="105" r="4.5" fill="#22d3ee"/>
+<text x="480" y="71" text-anchor="middle" class="branch" fill="#22d3ee">LANGUAGES</text>
+<path class="link" stroke="#a78bfa" d="M480,300 Q612.0688740771269,227.25 744,202"/>
+<line class="leaflink" x1="744" y1="202" x2="776" y2="117"/>
+<circle cx="776" cy="117" r="3.2" fill="#a78bfa"/>
+<text x="776" y="107" text-anchor="middle" class="leaf">React</text>
+<line class="leaflink" x1="744" y1="202" x2="824" y2="132"/>
+<circle cx="824" cy="132" r="3.2" fill="#a78bfa"/>
+<text x="833" y="136" text-anchor="start" class="leaf">Vue</text>
+<line class="leaflink" x1="744" y1="202" x2="858" y2="158"/>
+<circle cx="858" cy="158" r="3.2" fill="#a78bfa"/>
+<text x="867" y="162" text-anchor="start" class="leaf">Next.js</text>
+<line class="leaflink" x1="744" y1="202" x2="875" y2="192"/>
+<circle cx="875" cy="192" r="3.2" fill="#a78bfa"/>
+<text x="884" y="196" text-anchor="start" class="leaf">Tailwind</text>
+<line class="leaflink" x1="744" y1="202" x2="871" y2="227"/>
+<circle cx="871" cy="227" r="3.2" fill="#a78bfa"/>
+<text x="880" y="231" text-anchor="start" class="leaf">Bootstrap</text>
+<circle class="pulse" cx="744" cy="202" r="26" fill="#a78bfa" opacity=".25"/>
+<circle cx="744" cy="202" r="13" fill="#0b1220" stroke="#a78bfa" stroke-width="2.4"/>
+<circle cx="744" cy="202" r="4.5" fill="#a78bfa"/>
+<text x="744" y="168" text-anchor="middle" class="branch" fill="#a78bfa">FRONTEND</text>
+<path class="link" stroke="#34d399" d="M480,300 Q612.0688740771269,324.75 744,398"/>
+<line class="leaflink" x1="744" y1="398" x2="871" y2="373"/>
+<circle cx="871" cy="373" r="3.2" fill="#34d399"/>
+<text x="880" y="377" text-anchor="start" class="leaf">Laravel</text>
+<line class="leaflink" x1="744" y1="398" x2="875" y2="408"/>
+<circle cx="875" cy="408" r="3.2" fill="#34d399"/>
+<text x="884" y="412" text-anchor="start" class="leaf">CodeIgniter</text>
+<line class="leaflink" x1="744" y1="398" x2="858" y2="442"/>
+<circle cx="858" cy="442" r="3.2" fill="#34d399"/>
+<text x="867" y="446" text-anchor="start" class="leaf">Node.js</text>
+<line class="leaflink" x1="744" y1="398" x2="824" y2="468"/>
+<circle cx="824" cy="468" r="3.2" fill="#34d399"/>
+<text x="833" y="472" text-anchor="start" class="leaf">Express</text>
+<line class="leaflink" x1="744" y1="398" x2="776" y2="483"/>
+<circle cx="776" cy="483" r="3.2" fill="#34d399"/>
+<text x="776" y="503" text-anchor="middle" class="leaf">REST API</text>
+<circle class="pulse" cx="744" cy="398" r="26" fill="#34d399" opacity=".25"/>
+<circle cx="744" cy="398" r="13" fill="#0b1220" stroke="#34d399" stroke-width="2.4"/>
+<circle cx="744" cy="398" r="4.5" fill="#34d399"/>
+<text x="744" y="444" text-anchor="middle" class="branch" fill="#34d399">BACKEND</text>
+<path class="link" stroke="#fbbf24" d="M480,300 Q480.0,373.5 480,495"/>
+<line class="leaflink" x1="480" y1="495" x2="575" y2="556"/>
+<circle cx="575" cy="556" r="3.2" fill="#fbbf24"/>
+<text x="584" y="560" text-anchor="start" class="leaf">MySQL</text>
+<line class="leaflink" x1="480" y1="495" x2="480" y2="580"/>
+<circle cx="480" cy="580" r="3.2" fill="#fbbf24"/>
+<text x="480" y="600" text-anchor="middle" class="leaf">MongoDB</text>
+<line class="leaflink" x1="480" y1="495" x2="385" y2="556"/>
+<circle cx="385" cy="556" r="3.2" fill="#fbbf24"/>
+<text x="376" y="560" text-anchor="end" class="leaf">Firebase</text>
+<circle class="pulse" cx="480" cy="495" r="26" fill="#fbbf24" opacity=".25"/>
+<circle cx="480" cy="495" r="13" fill="#0b1220" stroke="#fbbf24" stroke-width="2.4"/>
+<circle cx="480" cy="495" r="4.5" fill="#fbbf24"/>
+<text x="480" y="541" text-anchor="middle" class="branch" fill="#fbbf24">DATABASE</text>
+<path class="link" stroke="#f472b6" d="M480,300 Q347.9311259228731,324.75 216,398"/>
+<line class="leaflink" x1="216" y1="398" x2="184" y2="483"/>
+<circle cx="184" cy="483" r="3.2" fill="#f472b6"/>
+<text x="184" y="503" text-anchor="middle" class="leaf">Git</text>
+<line class="leaflink" x1="216" y1="398" x2="136" y2="468"/>
+<circle cx="136" cy="468" r="3.2" fill="#f472b6"/>
+<text x="127" y="472" text-anchor="end" class="leaf">Docker</text>
+<line class="leaflink" x1="216" y1="398" x2="102" y2="442"/>
+<circle cx="102" cy="442" r="3.2" fill="#f472b6"/>
+<text x="93" y="446" text-anchor="end" class="leaf">VPS</text>
+<line class="leaflink" x1="216" y1="398" x2="85" y2="408"/>
+<circle cx="85" cy="408" r="3.2" fill="#f472b6"/>
+<text x="76" y="412" text-anchor="end" class="leaf">cPanel</text>
+<line class="leaflink" x1="216" y1="398" x2="89" y2="373"/>
+<circle cx="89" cy="373" r="3.2" fill="#f472b6"/>
+<text x="80" y="377" text-anchor="end" class="leaf">Vercel</text>
+<circle class="pulse" cx="216" cy="398" r="26" fill="#f472b6" opacity=".25"/>
+<circle cx="216" cy="398" r="13" fill="#0b1220" stroke="#f472b6" stroke-width="2.4"/>
+<circle cx="216" cy="398" r="4.5" fill="#f472b6"/>
+<text x="216" y="444" text-anchor="middle" class="branch" fill="#f472b6">DEPLOYMENT</text>
+<path class="link" stroke="#60a5fa" d="M480,300 Q347.9311259228731,227.25 216,202"/>
+<line class="leaflink" x1="216" y1="202" x2="89" y2="227"/>
+<circle cx="89" cy="227" r="3.2" fill="#60a5fa"/>
+<text x="80" y="231" text-anchor="end" class="leaf">Whisper</text>
+<line class="leaflink" x1="216" y1="202" x2="85" y2="192"/>
+<circle cx="85" cy="192" r="3.2" fill="#60a5fa"/>
+<text x="76" y="196" text-anchor="end" class="leaf">LLM APIs</text>
+<line class="leaflink" x1="216" y1="202" x2="102" y2="158"/>
+<circle cx="102" cy="158" r="3.2" fill="#60a5fa"/>
+<text x="93" y="162" text-anchor="end" class="leaf">FFmpeg</text>
+<line class="leaflink" x1="216" y1="202" x2="136" y2="132"/>
+<circle cx="136" cy="132" r="3.2" fill="#60a5fa"/>
+<text x="127" y="136" text-anchor="end" class="leaf">Canvas</text>
+<line class="leaflink" x1="216" y1="202" x2="184" y2="117"/>
+<circle cx="184" cy="117" r="3.2" fill="#60a5fa"/>
+<text x="184" y="107" text-anchor="middle" class="leaf">Agents</text>
+<circle class="pulse" cx="216" cy="202" r="26" fill="#60a5fa" opacity=".25"/>
+<circle cx="216" cy="202" r="13" fill="#0b1220" stroke="#60a5fa" stroke-width="2.4"/>
+<circle cx="216" cy="202" r="4.5" fill="#60a5fa"/>
+<text x="216" y="168" text-anchor="middle" class="branch" fill="#60a5fa">AI &amp; MEDIA</text>
+<circle class="pulse" cx="480" cy="300" r="72" fill="#0ea5e9" opacity=".22"/>
+<circle cx="480" cy="300" r="56" fill="#0b1220" stroke="#22d3ee" stroke-width="2.6"/>
+<text x="480" y="296" text-anchor="middle" class="center1">AHMAD</text>
+<text x="480" y="318" text-anchor="middle" class="center2">AI VIDEO TOOLS</text>
 </svg>
