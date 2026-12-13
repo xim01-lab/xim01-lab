@@ -31,32 +31,44 @@ const ahmad = {
 ## :hammer_and_wrench: Skills — Studied at CodePolitan, Applied in Projects
 
 ### Languages & Fundamentals
-![languages](https://skillicons.dev/icons?i=html,css,js,ts,php,py&theme=dark)
+| ![HTML](https://skillicons.dev/icons?i=html&theme=dark) | ![CSS](https://skillicons.dev/icons?i=css&theme=dark) | ![JavaScript](https://skillicons.dev/icons?i=js&theme=dark) | ![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark) | ![PHP](https://skillicons.dev/icons?i=php&theme=dark) | ![Python](https://skillicons.dev/icons?i=py&theme=dark) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| HTML | CSS | JavaScript | TypeScript | PHP | Python |
 
 HTML, CSS, JavaScript, TypeScript, PHP, and Python — the foundation of everything I build, from responsive pages to the TypeScript + Python core of Caption Studio.
 
 ### Frontend Development
-![frontend](https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap&theme=dark)
+| ![React](https://skillicons.dev/icons?i=react&theme=dark) | ![Vue](https://skillicons.dev/icons?i=vue&theme=dark) | ![Next.js](https://skillicons.dev/icons?i=nextjs&theme=dark) | ![Tailwind](https://skillicons.dev/icons?i=tailwind&theme=dark) | ![Bootstrap](https://skillicons.dev/icons?i=bootstrap&theme=dark) | ![Vite](https://skillicons.dev/icons?i=vite&theme=dark) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| React | Vue | Next.js | Tailwind | Bootstrap | Vite |
 
 React, Vue, Next.js, Tailwind CSS, and Bootstrap. I build interfaces with Blade + Tailwind in team projects and canvas-based editors in Caption Studio.
 
 ### Backend & APIs
-![backend](https://skillicons.dev/icons?i=laravel,nodejs,express&theme=dark)
+| ![Laravel](https://skillicons.dev/icons?i=laravel&theme=dark) | ![CodeIgniter](https://skillicons.dev/icons?i=codeigniter&theme=dark) | ![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark) | ![Express](https://skillicons.dev/icons?i=express&theme=dark) | REST API |
+| :---: | :---: | :---: | :---: | :---: |
+| Laravel | CodeIgniter | Node.js | Express | REST API |
 
 Laravel, CodeIgniter, Node.js, Express, and REST API design — routing, authentication, and data flow for web applications.
 
 ### Databases
-![databases](https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark)
+| ![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark) | ![MongoDB](https://skillicons.dev/icons?i=mongodb&theme=dark) | ![Firebase](https://skillicons.dev/icons?i=firebase&theme=dark) |
+| :---: | :---: | :---: |
+| MySQL | MongoDB | Firebase |
 
 MySQL for relational data, MongoDB for documents, and Firebase for realtime features and auth.
 
 ### Deployment & Tools
-![deployment](https://skillicons.dev/icons?i=git,github,docker,vercel,vscode&theme=dark)
+| ![Git](https://skillicons.dev/icons?i=git&theme=dark) | ![GitHub](https://skillicons.dev/icons?i=github&theme=dark) | ![Docker](https://skillicons.dev/icons?i=docker&theme=dark) | ![Vercel](https://skillicons.dev/icons?i=vercel&theme=dark) | ![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark) | VPS / cPanel |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Git | GitHub | Docker | Vercel | VS Code | VPS / cPanel |
 
 Git and GitHub for version control, Docker for containers, VPS and cPanel for hosting, Vercel for frontend deployment.
 
 ### AI & Media Engineering
-![ai](https://skillicons.dev/icons?i=ts,py,ffmpeg&theme=dark)
+| Whisper | LLM APIs | ![FFmpeg](https://skillicons.dev/icons?i=ffmpeg&theme=dark) | ![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark) | ![Python](https://skillicons.dev/icons?i=py&theme=dark) |
+| :---: | :---: | :---: | :---: | :---: |
+| Whisper | LLM APIs | FFmpeg | TypeScript | Python |
 
 Whisper speech-to-text, LLM APIs for clip scoring and titles, FFmpeg pipelines for rendering, and canvas caption engines that match export pixel-for-pixel.
 
