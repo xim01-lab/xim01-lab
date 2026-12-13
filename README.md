@@ -45,7 +45,7 @@ HTML, CSS, JavaScript, TypeScript, PHP, and Python — the foundation of everyth
 React, Vue, Next.js, Tailwind CSS, and Bootstrap. I build interfaces with Blade + Tailwind in team projects and canvas-based editors in Caption Studio.
 
 ### Backend & APIs
-| ![Laravel](https://skillicons.dev/icons?i=laravel&theme=dark) | ![CodeIgniter](https://skillicons.dev/icons?i=codeigniter&theme=dark) | ![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark) | ![Express](https://skillicons.dev/icons?i=express&theme=dark) | REST API |
+| ![Laravel](https://skillicons.dev/icons?i=laravel&theme=dark) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" width="48" alt="CodeIgniter"> | ![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark) | ![Express](https://skillicons.dev/icons?i=express&theme=dark) | REST API |
 | :---: | :---: | :---: | :---: | :---: |
 | Laravel | CodeIgniter | Node.js | Express | REST API |
 
@@ -59,14 +59,14 @@ Laravel, CodeIgniter, Node.js, Express, and REST API design — routing, authent
 MySQL for relational data, MongoDB for documents, and Firebase for realtime features and auth.
 
 ### Deployment & Tools
-| ![Git](https://skillicons.dev/icons?i=git&theme=dark) | ![GitHub](https://skillicons.dev/icons?i=github&theme=dark) | ![Docker](https://skillicons.dev/icons?i=docker&theme=dark) | ![Vercel](https://skillicons.dev/icons?i=vercel&theme=dark) | ![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark) | VPS / cPanel |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Git | GitHub | Docker | Vercel | VS Code | VPS / cPanel |
+| ![Git](https://skillicons.dev/icons?i=git&theme=dark) | ![GitHub](https://skillicons.dev/icons?i=github&theme=dark) | ![Docker](https://skillicons.dev/icons?i=docker&theme=dark) | ![Vercel](https://skillicons.dev/icons?i=vercel&theme=dark) | ![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark) | ![VPS](https://skillicons.dev/icons?i=linux&theme=dark) | <img src="https://cdn.simpleicons.org/cpanel/orange" width="48" alt="cPanel"> |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Git | GitHub | Docker | Vercel | VS Code | VPS | cPanel |
 
 Git and GitHub for version control, Docker for containers, VPS and cPanel for hosting, Vercel for frontend deployment.
 
 ### AI & Media Engineering
-| Whisper | LLM APIs | ![FFmpeg](https://skillicons.dev/icons?i=ffmpeg&theme=dark) | ![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark) | ![Python](https://skillicons.dev/icons?i=py&theme=dark) |
+| Whisper | LLM APIs | <img src="https://cdn.simpleicons.org/ffmpeg/white" width="48" alt="FFmpeg"> | ![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark) | ![Python](https://skillicons.dev/icons?i=py&theme=dark) |
 | :---: | :---: | :---: | :---: | :---: |
 | Whisper | LLM APIs | FFmpeg | TypeScript | Python |
 
