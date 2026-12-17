@@ -196,30 +196,30 @@ text{font-family:'Segoe UI',Consolas,monospace}
 <circle cx="920" cy="240" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="280" r="1.3" fill="#1e293b"/>
 <circle cx="920" cy="320" r="1.3" fill="#1e293b"/>
-<text x="480" y="42" text-anchor="middle" class="title">SKILL ROADMAP</text>
+<text x="480" y="42" text-anchor="middle" class="title">GOALS 2027 · UPDATED DEC 2026</text>
 <line class="track" x1="110" y1="170" x2="850" y2="170"/>
 <line class="flow" x1="110" y1="170" x2="850" y2="170"/>
 <circle class="pulse" cx="110" cy="170" r="30" fill="#22d3ee" opacity=".22"/>
 <circle cx="110" cy="170" r="15" fill="#0b1220" stroke="#22d3ee" stroke-width="2.6"/>
 <circle cx="110" cy="170" r="5.5" fill="#22d3ee"/>
-<text x="110" y="92" text-anchor="middle" class="when" fill="#22d3ee">NOW</text>
+<text x="110" y="92" text-anchor="middle" class="when" fill="#22d3ee">DEC 2026</text>
 <text x="110" y="116" text-anchor="middle" class="phase">Foundation</text>
-<text x="110" y="222" text-anchor="middle" class="desc">CodePolitan fullstack</text>
-<text x="110" y="242" text-anchor="middle" class="desc">Portfolio live</text>
+<text x="110" y="222" text-anchor="middle" class="desc">Caption Studio final</text>
+<text x="110" y="242" text-anchor="middle" class="desc">Portfolio + demo live</text>
 <circle class="pulse" cx="295" cy="170" r="30" fill="#a78bfa" opacity=".22"/>
 <circle cx="295" cy="170" r="15" fill="#0b1220" stroke="#a78bfa" stroke-width="2.6"/>
 <circle cx="295" cy="170" r="5.5" fill="#a78bfa"/>
 <text x="295" y="228" text-anchor="middle" class="when" fill="#a78bfa">Q1 2027</text>
 <text x="295" y="252" text-anchor="middle" class="phase">First Income</text>
-<text x="295" y="104" text-anchor="middle" class="desc">Freelance clients</text>
+<text x="295" y="104" text-anchor="middle" class="desc">First freelance client</text>
 <text x="295" y="124" text-anchor="middle" class="desc">Remote applications</text>
 <circle class="pulse" cx="480" cy="170" r="30" fill="#34d399" opacity=".22"/>
 <circle cx="480" cy="170" r="15" fill="#0b1220" stroke="#34d399" stroke-width="2.6"/>
 <circle cx="480" cy="170" r="5.5" fill="#34d399"/>
 <text x="480" y="92" text-anchor="middle" class="when" fill="#34d399">Q2 2027</text>
 <text x="480" y="116" text-anchor="middle" class="phase">Product Launch</text>
-<text x="480" y="222" text-anchor="middle" class="desc">Caption Studio beta</text>
-<text x="480" y="242" text-anchor="middle" class="desc">Paid release</text>
+<text x="480" y="222" text-anchor="middle" class="desc">Caption Studio paid release</text>
+<text x="480" y="242" text-anchor="middle" class="desc">First paying users</text>
 <circle class="pulse" cx="665" cy="170" r="30" fill="#fbbf24" opacity=".22"/>
 <circle cx="665" cy="170" r="15" fill="#0b1220" stroke="#fbbf24" stroke-width="2.6"/>
 <circle cx="665" cy="170" r="5.5" fill="#fbbf24"/>
